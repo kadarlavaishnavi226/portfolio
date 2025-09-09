@@ -1,0 +1,135 @@
+body{
+    background-color: #e7fafe;
+    padding: 20px;
+}
+h1{
+   color: #222; 
+   text-align: center;
+   font-size: 40px;
+   transition: all 2s ease;
+}
+h1:hover{text-decoration: underline;
+    transform: scale(1.5);
+
+}
+p{
+    text-align: center;
+    font-size: 30px;
+}
+nav{
+    text-align: center;
+}
+nav a{
+    margin: 0 20px;
+    padding: 8px;
+    font-weight:bold ;
+    color:blue;
+    border-radius: 5px;
+     font-size: 30px;
+}
+nav a:hover{
+    background-color:blue;
+    color:white;
+}
+hr{
+    margin: 30px auto;
+    width: 800px;
+    border-top:2px solid ;
+}
+section{
+    background-color: white;
+    width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px blueviolet;
+}
+article{
+    background-color: #e7fafe;
+    padding: 20px;
+    box-shadow: 0 3px 12px blue;
+    border-left: 4px solid lightblue;
+    border-radius:15px ;
+    transition: transform 2s;
+}
+article{
+    transform: translateX(10px);
+}
+figure{
+    text-align: center;
+    
+}
+figure img{
+    border-radius: 100px;
+    border:3px solid darkblue;
+}
+figcaption{
+    font-size: 30px;
+}
+section h2{
+    border-bottom: 2px solid darkblue;
+    padding-bottom: 15px;
+}
+h3{
+  font-size: 40px;
+}
+details{
+    margin-top:40px ;
+}
+summary{
+    font-size: 30px;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+}
+ li{
+    background-color:lightblue;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 20px 0;
+    text-align: left;
+    font-size: 20px;
+}
+ul{
+    list-style-type: none;
+}
+article.hover{
+    background-color: rgb(46, 48, 48);
+    color: rgb(5, 14, 75);
+}
+li:hover{
+    background-color: darkcyan;
+    color:white;
+
+}
+h3:hover{
+    background-color: rgb(45, 144, 220);
+    color:white;
+}
+span{
+    background-color:darkcyan ;
+    font-weight: bold;
+}
+form{
+    text-align: center;
+    font-size: 15px;
+}
+button{
+    margin-left:25px;
+    padding: 10px;
+    background-color: rgb(34, 150, 244);
+    color: #e7fafe;
+    font-weight: bold;
+    border-radius: 15px;
+}
+button :hover{
+    background-color: lightblue;
+    color: aliceblue;
+}
+input,textarea{
+    width: 100%;
+    padding: 5px;
+}
+
+
